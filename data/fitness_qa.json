@@ -1,0 +1,717 @@
+[
+  {
+    "id": 1,
+    "question": "How many calories should I eat to lose weight?",
+    "answers": [
+      "A simple start is to eat 300–500 fewer calories than your daily maintenance. For safe weight loss aim for 0.5–1 kg per week. If unsure, consult a dietitian."
+    ],
+    "tags": ["nutrition", "weight-loss", "beginner"],
+    "examples": [
+      "calorie deficit for weight loss",
+      "how many calories to cut to lose weight",
+      "how to eat less to lose fat"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How many push-ups should I do?",
+    "answers": [
+      "Start with 3 sets of 5–10 push-ups if you're a beginner. Build up gradually to avoid injury. Focus on proper form: keep your body straight and lower until your chest nearly touches the ground."
+    ],
+    "tags": ["strength", "beginner", "form"],
+    "examples": [
+      "how many pushups",
+      "push up reps",
+      "how to start push-ups"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What should I eat after a workout?",
+    "answers": [
+      "Eat a meal with protein and carbs within 30–60 minutes after exercising. Examples: chicken with rice, yogurt with fruit, or a smoothie. This helps repair muscles and replenish energy."
+    ],
+    "tags": ["nutrition", "recovery", "post-workout"],
+    "examples": [
+      "post workout meal",
+      "what to eat after exercise",
+      "recovery food"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "How do I warm up before exercising?",
+    "answers": [
+      "Spend 5–10 minutes doing light cardio like walking or jumping jacks, followed by dynamic stretches for the muscles you'll use. This increases blood flow and reduces injury risk."
+    ],
+    "tags": ["warm-up", "safety", "beginner"],
+    "examples": [
+      "warm up routine",
+      "how to prepare for workout",
+      "pre-exercise stretches"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What if I have knee pain during squats?",
+    "answers": [
+      "Stop if you feel sharp pain. Try modifying squats by reducing depth or using a chair for support. If pain persists, see a doctor to rule out injury."
+    ],
+    "tags": ["injury", "safety", "squats"],
+    "examples": [
+      "knee hurts when squatting",
+      "pain in knee during exercise",
+      "squats hurting knees"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "How often should I work out?",
+    "answers": [
+      "Aim for 3–5 days per week, with rest days in between. Include a mix of cardio, strength, and flexibility. Listen to your body and adjust as needed."
+    ],
+    "tags": ["frequency", "beginner", "routine"],
+    "examples": [
+      "workout schedule",
+      "how many days to exercise",
+      "exercise frequency"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What are good protein sources?",
+    "answers": [
+      "Chicken, fish, eggs, beans, tofu, and Greek yogurt are excellent. Aim for 1.6–2.2 grams of protein per kg of body weight daily for muscle building."
+    ],
+    "tags": ["nutrition", "protein", "diet"],
+    "examples": [
+      "high protein foods",
+      "protein rich diet",
+      "what to eat for protein"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How do I build muscle?",
+    "answers": [
+      "Lift weights 2–3 times per week, focusing on compound exercises like squats and deadlifts. Eat enough protein and calories. Rest and recover between sessions."
+    ],
+    "tags": ["strength", "muscle-building", "intermediate"],
+    "examples": [
+      "gain muscle",
+      "how to get bigger muscles",
+      "muscle growth tips"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "What equipment do I need for home workouts?",
+    "answers": [
+      "None is required! Bodyweight exercises like push-ups and squats work great. If you want, add dumbbells or resistance bands for variety."
+    ],
+    "tags": ["equipment", "home-workout", "beginner"],
+    "examples": [
+      "home gym equipment",
+      "what do I need for workouts at home",
+      "no equipment exercises"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "How long should a workout be?",
+    "answers": [
+      "20–60 minutes is effective for most people. Shorter sessions are better than none, and consistency matters more than length."
+    ],
+    "tags": ["duration", "beginner", "routine"],
+    "examples": [
+      "workout time",
+      "how long to exercise",
+      "session length"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "What if I feel dizzy during exercise?",
+    "answers": [
+      "Stop immediately and sit or lie down. Drink water and breathe deeply. If it persists, see a doctor. It could be dehydration or low blood sugar."
+    ],
+    "tags": ["safety", "injury", "symptoms"],
+    "examples": [
+      "dizzy when working out",
+      "feeling lightheaded during exercise",
+      "workout dizziness"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "How do I improve my running speed?",
+    "answers": [
+      "Incorporate interval training: alternate fast and slow paces. Build endurance with longer runs, and strengthen legs with squats and lunges."
+    ],
+    "tags": ["running", "speed", "intermediate"],
+    "examples": [
+      "run faster",
+      "increase running pace",
+      "speed training"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "What are healthy snacks?",
+    "answers": [
+      "Nuts, fruits, yogurt, or veggie sticks with hummus. Keep portions small and choose whole foods over processed ones."
+    ],
+    "tags": ["nutrition", "snacks", "diet"],
+    "examples": [
+      "healthy eating between meals",
+      "good snacks",
+      "snack ideas"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "How do I stretch after a workout?",
+    "answers": [
+      "Hold static stretches for 20–30 seconds per muscle group. Focus on major areas like legs, back, and shoulders. Breathe deeply and don't bounce."
+    ],
+    "tags": ["stretching", "recovery", "cool-down"],
+    "examples": [
+      "post workout stretches",
+      "cool down routine",
+      "how to stretch"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "What if my muscles are sore?",
+    "answers": [
+      "Mild soreness is normal. Rest, hydrate, and use light activity. If severe or persistent, see a doctor. Ice and gentle massage can help."
+    ],
+    "tags": ["recovery", "soreness", "injury"],
+    "examples": [
+      "muscle pain after workout",
+      "sore muscles",
+      "delayed onset muscle soreness"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "How many sets and reps for strength training?",
+    "answers": [
+      "For beginners: 2–3 sets of 8–12 reps per exercise. Rest 60–90 seconds between sets. Increase weight as you get stronger."
+    ],
+    "tags": ["strength", "sets", "reps"],
+    "examples": [
+      "how many reps",
+      "sets and reps guide",
+      "strength training volume"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "What should I drink during workouts?",
+    "answers": [
+      "Water is usually enough for short sessions. For longer than 60 minutes, try an electrolyte drink. Avoid sugary sports drinks unless intense."
+    ],
+    "tags": ["hydration", "nutrition", "during-workout"],
+    "examples": [
+      "workout drinks",
+      "what to drink when exercising",
+      "hydration tips"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "How do I lose belly fat?",
+    "answers": [
+      "Spot reduction isn't possible. Focus on overall fat loss through diet and cardio. Strength training helps build muscle and boost metabolism."
+    ],
+    "tags": ["weight-loss", "belly-fat", "nutrition"],
+    "examples": [
+      "lose stomach fat",
+      "reduce belly",
+      "ab fat loss"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "What are compound exercises?",
+    "answers": [
+      "Exercises that work multiple muscle groups, like squats, deadlifts, and push-ups. They're efficient for building strength and burning calories."
+    ],
+    "tags": ["strength", "exercises", "compound"],
+    "examples": [
+      "multi-joint exercises",
+      "what are compound lifts",
+      "full body exercises"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "How do I track my progress?",
+    "answers": [
+      "Measure weight, body measurements, or take photos monthly. Track workouts in a journal. Use apps for consistency."
+    ],
+    "tags": ["progress", "tracking", "motivation"],
+    "examples": [
+      "monitor fitness gains",
+      "how to see improvement",
+      "progress tracking"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "What if I miss a workout?",
+    "answers": [
+      "Don't stress! Get back on track the next day. Consistency over time matters more than perfection."
+    ],
+    "tags": ["motivation", "routine", "missed-workout"],
+    "examples": [
+      "skipped workout",
+      "missed exercise day",
+      "what to do if I miss a session"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "How do I build endurance?",
+    "answers": [
+      "Start slow and gradually increase duration or intensity. Include cardio like running or cycling 3–4 times per week."
+    ],
+    "tags": ["endurance", "cardio", "intermediate"],
+    "examples": [
+      "improve stamina",
+      "build cardio endurance",
+      "longer workouts"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "What are good cardio exercises?",
+    "answers": [
+      "Running, cycling, swimming, jumping rope, or brisk walking. Aim for 150 minutes moderate cardio per week."
+    ],
+    "tags": ["cardio", "exercises", "beginner"],
+    "examples": [
+      "cardiovascular exercises",
+      "heart rate exercises",
+      "aerobic activities"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "How do I avoid injury?",
+    "answers": [
+      "Warm up properly, use correct form, and progress slowly. Listen to your body and rest when needed. If injured, see a doctor."
+    ],
+    "tags": ["safety", "injury-prevention", "form"],
+    "examples": [
+      "prevent workout injuries",
+      "safe exercising",
+      "injury avoidance"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "What should I eat for breakfast?",
+    "answers": [
+      "Oatmeal with fruit, eggs with veggies, or yogurt with nuts. Include protein, carbs, and healthy fats for sustained energy."
+    ],
+    "tags": ["nutrition", "breakfast", "diet"],
+    "examples": [
+      "healthy breakfast ideas",
+      "morning meal",
+      "what to eat in the morning"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "How do I do a proper plank?",
+    "answers": [
+      "Start on forearms and toes, body straight. Engage core, don't let hips sag. Hold for 20–60 seconds, breathing steadily."
+    ],
+    "tags": ["form", "core", "plank"],
+    "examples": [
+      "plank form",
+      "how to plank correctly",
+      "plank technique"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "What if I have back pain?",
+    "answers": [
+      "Avoid exercises that strain your back. Focus on core strengthening. If pain is severe or persistent, consult a doctor."
+    ],
+    "tags": ["injury", "back-pain", "safety"],
+    "examples": [
+      "back hurts when exercising",
+      "pain in lower back",
+      "back injury during workout"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "How do I increase flexibility?",
+    "answers": [
+      "Stretch daily, holding for 20–30 seconds. Yoga or Pilates can help. Be patient; flexibility improves gradually."
+    ],
+    "tags": ["flexibility", "stretching", "yoga"],
+    "examples": [
+      "become more flexible",
+      "improve range of motion",
+      "flexibility training"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "What are isolation exercises?",
+    "answers": [
+      "Exercises targeting one muscle group, like bicep curls or leg extensions. Use them to supplement compound lifts."
+    ],
+    "tags": ["strength", "exercises", "isolation"],
+    "examples": [
+      "single muscle exercises",
+      "what are isolation lifts",
+      "targeted exercises"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "How do I stay motivated?",
+    "answers": [
+      "Set small goals, track progress, and find a workout buddy. Reward yourself and remember why you started."
+    ],
+    "tags": ["motivation", "goals", "mindset"],
+    "examples": [
+      "keep exercising",
+      "motivation for workouts",
+      "stay committed to fitness"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "What if I'm too tired to work out?",
+    "answers": [
+      "Rest if needed, but try a short walk. Fatigue might mean you need more sleep or better nutrition."
+    ],
+    "tags": ["fatigue", "rest", "motivation"],
+    "examples": [
+      "tired to exercise",
+      "no energy for workout",
+      "feeling exhausted"
+    ]
+  },
+  {
+    "id": 32,
+    "question": "How do I build abs?",
+    "answers": [
+      "Do core exercises like planks and crunches, but reduce body fat through diet and cardio for visible abs."
+    ],
+    "tags": ["core", "abs", "strength"],
+    "examples": [
+      "six pack abs",
+      "abdominal exercises",
+      "build stomach muscles"
+    ]
+  },
+  {
+    "id": 33,
+    "question": "What are supersets?",
+    "answers": [
+      "Doing two exercises back-to-back without rest. It saves time and increases intensity."
+    ],
+    "tags": ["training", "superset", "advanced"],
+    "examples": [
+      "what are supersets",
+      "paired exercises",
+      "superset training"
+    ]
+  },
+  {
+    "id": 34,
+    "question": "How do I breathe during exercise?",
+    "answers": [
+      "Breathe out during exertion (lifting), in during release. For cardio, breathe steadily through nose and mouth."
+    ],
+    "tags": ["breathing", "form", "technique"],
+    "examples": [
+      "proper breathing in workouts",
+      "how to breathe when lifting",
+      "exercise breathing"
+    ]
+  },
+  {
+    "id": 35,
+    "question": "What if I gain weight while exercising?",
+    "answers": [
+      "Muscle weighs more than fat. Focus on measurements and how clothes fit. It might be temporary water retention."
+    ],
+    "tags": ["weight", "progress", "muscle"],
+    "examples": [
+      "weight gain during workouts",
+      "gaining weight while training",
+      "scale going up"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "How do I do burpees?",
+    "answers": [
+      "Squat down, kick feet back to plank, do a push-up, jump feet forward, then jump up. Start slow to learn form."
+    ],
+    "tags": ["form", "burpees", "full-body"],
+    "examples": [
+      "burpee technique",
+      "how to burpee",
+      "burpee form"
+    ]
+  },
+  {
+    "id": 37,
+    "question": "What are macros?",
+    "answers": [
+      "Macronutrients: protein, carbs, fats. Balance them for your goals, e.g., more protein for muscle building."
+    ],
+    "tags": ["nutrition", "macros", "diet"],
+    "examples": [
+      "protein carbs fat",
+      "macronutrient breakdown",
+      "what are macros in diet"
+    ]
+  },
+  {
+    "id": 38,
+    "question": "How do I recover from a hard workout?",
+    "answers": [
+      "Rest, hydrate, eat protein-rich foods, and sleep well. Light stretching or walking can aid recovery."
+    ],
+    "tags": ["recovery", "rest", "post-workout"],
+    "examples": [
+      "workout recovery",
+      "how to recover after exercise",
+      "post intense session"
+    ]
+  },
+  {
+    "id": 39,
+    "question": "What if I have shoulder pain?",
+    "answers": [
+      "Modify exercises to avoid overhead movements. Strengthen rotator cuff muscles. Consult a doctor if pain persists."
+    ],
+    "tags": ["injury", "shoulder", "safety"],
+    "examples": [
+      "shoulder hurts",
+      "pain in shoulder during workout",
+      "shoulder injury"
+    ]
+  },
+  {
+    "id": 40,
+    "question": "How do I do lunges?",
+    "answers": [
+      "Step forward, lower until both knees are bent 90 degrees. Push back to start. Keep torso upright."
+    ],
+    "tags": ["form", "lunges", "legs"],
+    "examples": [
+      "lunge technique",
+      "how to lunge",
+      "proper lunges"
+    ]
+  },
+  {
+    "id": 41,
+    "question": "What are good sources of carbs?",
+    "answers": [
+      "Oats, rice, potatoes, fruits, and whole grains. They provide energy for workouts."
+    ],
+    "tags": ["nutrition", "carbs", "diet"],
+    "examples": [
+      "carbohydrate foods",
+      "healthy carbs",
+      "carb sources"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "How do I improve my pull-up?",
+    "answers": [
+      "Practice assisted pull-ups or negatives. Strengthen back and biceps with rows and lat pulldowns."
+    ],
+    "tags": ["strength", "pull-up", "intermediate"],
+    "examples": [
+      "pull up progress",
+      "how to do more pull-ups",
+      "pull-up training"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "What if I have wrist pain?",
+    "answers": [
+      "Adjust grip or use wrist supports. Avoid exercises that strain wrists. See a doctor if needed."
+    ],
+    "tags": ["injury", "wrist", "safety"],
+    "examples": [
+      "wrist hurts when exercising",
+      "pain in wrist",
+      "wrist injury"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "How do I do squats?",
+    "answers": [
+      "Feet shoulder-width, lower as if sitting back into a chair. Keep chest up, knees tracking over toes."
+    ],
+    "tags": ["form", "squats", "legs"],
+    "examples": [
+      "squat technique",
+      "how to squat",
+      "proper squats"
+    ]
+  },
+  {
+    "id": 45,
+    "question": "What are healthy fats?",
+    "answers": [
+      "Avocados, nuts, olive oil, and fatty fish. They support hormone production and nutrient absorption."
+    ],
+    "tags": ["nutrition", "fats", "diet"],
+    "examples": [
+      "good fats",
+      "healthy fat sources",
+      "fat in diet"
+    ]
+  },
+  {
+    "id": 46,
+    "question": "How do I build leg muscles?",
+    "answers": [
+      "Do squats, lunges, and deadlifts 2–3 times per week. Include both heavy and light sets."
+    ],
+    "tags": ["strength", "legs", "muscle-building"],
+    "examples": [
+      "leg workouts",
+      "build quads and hamstrings",
+      "stronger legs"
+    ]
+  },
+  {
+    "id": 47,
+    "question": "What if I feel nauseous after eating?",
+    "answers": [
+      "Eat smaller meals, avoid heavy foods before workouts. It might be overeating or dehydration."
+    ],
+    "tags": ["nutrition", "nausea", "post-meal"],
+    "examples": [
+      "nausea after food",
+      "feeling sick after eating",
+      "stomach upset"
+    ]
+  },
+  {
+    "id": 48,
+    "question": "How do I do deadlifts?",
+    "answers": [
+      "Hinge at hips, grip bar, keep back straight, lift by driving through heels. Start with light weight."
+    ],
+    "tags": ["form", "deadlift", "strength"],
+    "examples": [
+      "deadlift technique",
+      "how to deadlift",
+      "proper deadlifts"
+    ]
+  },
+  {
+    "id": 49,
+    "question": "What are electrolytes?",
+    "answers": [
+      "Sodium, potassium, magnesium. Important for hydration during long workouts. Found in sports drinks or bananas."
+    ],
+    "tags": ["hydration", "electrolytes", "nutrition"],
+    "examples": [
+      "what are electrolytes",
+      "electrolyte balance",
+      "minerals for hydration"
+    ]
+  },
+  {
+    "id": 50,
+    "question": "How do I stay hydrated?",
+    "answers": [
+      "Drink water throughout the day. Aim for 3–4 liters daily, more if exercising. Check urine color: pale yellow is good."
+    ],
+    "tags": ["hydration", "water", "health"],
+    "examples": [
+      "drink enough water",
+      "hydration tips",
+      "how much water to drink"
+    ]
+  },
+  {
+    "id": 51,
+    "question": "What if I have ankle pain?",
+    "answers": [
+      "Rest and ice. Strengthen ankles with resistance bands. Wear supportive shoes. Consult a doctor if severe."
+    ],
+    "tags": ["injury", "ankle", "safety"],
+    "examples": [
+      "ankle hurts",
+      "pain in ankle",
+      "ankle injury"
+    ]
+  },
+  {
+    "id": 52,
+    "question": "How do I do push-ups?",
+    "answers": [
+      "Hands shoulder-width, body straight, lower chest to ground, push back up. Modify on knees if needed."
+    ],
+    "tags": ["form", "push-ups", "chest"],
+    "examples": [
+      "push up technique",
+      "how to push-up",
+      "proper push-ups"
+    ]
+  },
+  {
+    "id": 53,
+    "question": "What are good pre-workout snacks?",
+    "answers": [
+      "Banana with peanut butter, yogurt, or a small smoothie. Provides quick energy without heaviness."
+    ],
+    "tags": ["nutrition", "snacks", "pre-workout"],
+    "examples": [
+      "snacks before exercise",
+      "pre workout food",
+      "energy snacks"
+    ]
+  },
+  {
+    "id": 54,
+    "question": "How do I build upper body strength?",
+    "answers": [
+      "Do push-ups, pull-ups, and shoulder presses. Include both pushing and pulling exercises for balance."
+    ],
+    "tags": ["strength", "upper-body", "muscle-building"],
+    "examples": [
+      "upper body workouts",
+      "stronger arms and chest",
+      "build upper muscles"
+    ]
+  },
+  {
+    "id": 55,
+    "question": "What if I have hip pain?",
+    "answers": [
+      "Modify movements to reduce strain. Strengthen glutes and core. See a doctor for persistent pain."
+    ],
+    "tags": ["injury", "hip", "safety"],
+    "examples": [
+      "hip hurts when exercising",
+      "pain in hip",
+      "hip injury"
+    ]
+  }
+]

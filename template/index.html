@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitnessMate Chatbot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <header>
+      <h1>FitnessMate</h1>
+      <p>Your AI Fitness Companion</p>
+    </header>
+
+    <div class="chat-box" id="chat-box">
+      <div class="bot-message fade-in">👋 Hello! I'm FitnessMate. Ready to start your workout journey?</div>
+    </div>
+
+    <form id="chat-form" onsubmit="sendMessage(event)">
+      <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="../static/script.js"></script>
+</body>
+</html>

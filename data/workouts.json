@@ -1,0 +1,86 @@
+[
+  {
+    "day": "Day 1: Full Body Beginner",
+    "level": "beginner",
+    "duration_min": 20,
+    "exercises": [
+      {"name": "Jumping jacks", "time": "45s", "sets": 1, "notes": "Warm up"},
+      {"name": "Bodyweight squats", "reps": "12", "sets": 2, "notes": "Chest up"},
+      {"name": "Knee push-ups", "reps": "8-10", "sets": 2, "notes": "Keep core tight"},
+      {"name": "Plank", "time": "30s", "sets": 2, "notes": "Breathe steady"}
+    ],
+    "tags": ["no-equipment", "home", "full-body"]
+  },
+  {
+    "day": "Day 2: Upper Body Focus",
+    "level": "beginner",
+    "duration_min": 25,
+    "exercises": [
+      {"name": "Arm circles", "time": "30s each direction", "sets": 1, "notes": "Warm up"},
+      {"name": "Wall push-ups", "reps": "10", "sets": 3, "notes": "Feet closer for harder"},
+      {"name": "Superman holds", "time": "20s", "sets": 3, "notes": "Lift arms and legs"},
+      {"name": "Shoulder shrugs", "reps": "15", "sets": 2, "notes": "Use water bottles if available"}
+    ],
+    "tags": ["no-equipment", "home", "upper-body"]
+  },
+  {
+    "day": "Day 3: Lower Body Focus",
+    "level": "beginner",
+    "duration_min": 25,
+    "exercises": [
+      {"name": "March in place", "time": "1 min", "sets": 1, "notes": "Warm up"},
+      {"name": "Bodyweight lunges", "reps": "8 each leg", "sets": 3, "notes": "Alternate legs"},
+      {"name": "Glute bridges", "reps": "12", "sets": 3, "notes": "Squeeze glutes at top"},
+      {"name": "Calf raises", "reps": "15", "sets": 2, "notes": "Slow and controlled"}
+    ],
+    "tags": ["no-equipment", "home", "lower-body"]
+  },
+  {
+    "day": "Day 4: Core and Cardio",
+    "level": "beginner",
+    "duration_min": 20,
+    "exercises": [
+      {"name": "High knees", "time": "30s", "sets": 1, "notes": "Warm up"},
+      {"name": "Bicycle crunches", "reps": "10 each side", "sets": 3, "notes": "Twist fully"},
+      {"name": "Mountain climbers", "time": "30s", "sets": 3, "notes": "Keep core engaged"},
+      {"name": "Russian twists", "reps": "10 each side", "sets": 2, "notes": "Sit with knees bent"}
+    ],
+    "tags": ["no-equipment", "home", "core", "cardio"]
+  },
+  {
+    "day": "Day 5: Full Body Intermediate",
+    "level": "intermediate",
+    "duration_min": 30,
+    "exercises": [
+      {"name": "Burpees", "reps": "5", "sets": 3, "notes": "Explosive movement"},
+      {"name": "Push-ups", "reps": "10-12", "sets": 3, "notes": "Full range"},
+      {"name": "Squats with jump", "reps": "10", "sets": 3, "notes": "Land softly"},
+      {"name": "Plank with shoulder taps", "time": "20s", "sets": 3, "notes": "Alternate taps"}
+    ],
+    "tags": ["no-equipment", "home", "full-body"]
+  },
+  {
+    "day": "Day 6: Strength Builder",
+    "level": "intermediate",
+    "duration_min": 35,
+    "exercises": [
+      {"name": "Diamond push-ups", "reps": "8", "sets": 3, "notes": "Hands in diamond shape"},
+      {"name": "Lunges with twist", "reps": "8 each leg", "sets": 3, "notes": "Twist torso"},
+      {"name": "Superman with hold", "time": "30s", "sets": 3, "notes": "Hold at top"},
+      {"name": "Wall sit", "time": "30s", "sets": 2, "notes": "Back against wall"}
+    ],
+    "tags": ["no-equipment", "home", "strength"]
+  },
+  {
+    "day": "Day 7: Advanced HIIT",
+    "level": "advanced",
+    "duration_min": 40,
+    "exercises": [
+      {"name": "Burpee box jumps (imaginary)", "reps": "6", "sets": 4, "notes": "Jump high"},
+      {"name": "Push-up to plank row (alternate)", "reps": "8 each arm", "sets": 3, "notes": "Row elbow back"},
+      {"name": "Pistol squat (assisted)", "reps": "5 each leg", "sets": 3, "notes": "Use wall for balance"},
+      {"name": "Hollow body hold", "time": "45s", "sets": 3, "notes": "Body off ground"}
+    ],
+    "tags": ["no-equipment", "home", "hiit", "advanced"]
+  }
+]
